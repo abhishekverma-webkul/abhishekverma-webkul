@@ -39,8 +39,12 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhishekverma-webkul&show_icons=true&count_private=true&include_all_commits=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekverma-webkul&layout=compact&hide_border=true" alt="Top languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" />
 </p>
 
 <p align="center">
