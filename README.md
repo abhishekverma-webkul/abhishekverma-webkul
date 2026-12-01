@@ -2,6 +2,12 @@
 <h3 align="center">Backend developer at Webkul, building PIM and e-commerce software with PHP and Laravel</h3>
 
 <p align="center">
+  <a href="https://github.com/abhishekverma-webkul">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Backend+Developer+%40+Webkul;PHP+%26+Laravel+Enthusiast;Building+UnoPim+PIM+%26+Connectors;Contributing+to+Bagisto" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhishekverma-webkul&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -48,8 +54,21 @@
 </p>
 
 <p align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=abhishekverma-webkul&hide_border=true" alt="GitHub streak" />
 </p>
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishekverma-webkul/abhishekverma-webkul/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishekverma-webkul/abhishekverma-webkul/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/abhishekverma-webkul/abhishekverma-webkul/output/github-snake.svg" />
+</picture>
 
 ## 🤝 Connect with me
 
